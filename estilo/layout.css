@@ -1,4 +1,3 @@
-
 /* ***************************************/
 /*             LaVuelta2026              */
 /*          Estilos generales            */
@@ -86,7 +85,7 @@ search {
     justify-self: end;
     padding: 0.5em;
     margin: 0.5em 1em;
-    border: 0.1em solid var(--color-principal);
+    border: 0.1em solid;
 }
 
 /* Especificidad: 001 */
@@ -195,6 +194,18 @@ form > fieldset > button {
     margin-top: 1em;
     box-sizing: border-box;
 }
+/* Especificidad: 003 */
+main > section > div {
+    width: 100%;
+    height: 65vh;
+    min-height: 25em;
+}
+
+/* Especificidad: 002 */
+main img {
+    max-width: 100%;
+    height: auto;
+}
 
 @media screen and (max-width: 1024px) {
 
@@ -255,10 +266,12 @@ form > fieldset > button {
     }
 
     /* Especificidad: 002 */
-    main img {
-        max-width: 100%;
+    /*main img {*/
+        /*ADVERTENCIA: redefinición de la propiedad con valor original max-width: 100%; */
+        /*ADVERTENCIA: redefinición de la propiedad con valor original height: auto; */
+        /*max-width: 100%;
         height: auto;
-    }
+    }*/
 
     /* Especificidad: 002 */
     main video,
@@ -297,5 +310,22 @@ form > fieldset > button {
     form > fieldset > button {
         /*ADVERTENCIA: redefinición de la propiedad con valor original align-self: center; */
         align-self: stretch;
+    }
+
+    /* Especificidad: 003 */
+    article h2 + img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Especificidad: 003 */
+    main > section > div {
+        /*ADVERTENCIA: redefinición de la propiedad con valor original width: 100%; */
+        /*ADVERTENCIA: redefinición de la propiedad con valor original height: 65vh; */
+        /*ADVERTENCIA: redefinición de la propiedad con valor original min-height: 25em; */
+        width: 100%;
+        height: 60vh;
+        min-height: 20em;
     }
 }

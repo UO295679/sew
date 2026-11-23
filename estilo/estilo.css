@@ -142,8 +142,3 @@ nav[aria-label="migas"] ol > li:last-child {
 input[type="search"] {
     border: none;
 }
-/* Especificidad: 001 */
-mark {
-    background-color: var(--color-secundario);
-    color: var(--color-negro);
-}
