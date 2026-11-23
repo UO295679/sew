@@ -74,16 +74,16 @@ class Buscador {
                 nodo = walker.nextNode();
             }
 
-            // Resaltar los resultados
             resultados.forEach(nodo => {
-
-                const nuevoTexto = nodo.textContent.replaceAll(
-                    regexp,
-                    "<mark>$&</mark>"
-                );
-
-                nodo.parentElement.innerHTML = nuevoTexto;
-
+                const partes = nodo.textContent.split(new RegExp(`(${textoSeguro})`, "gi"));
+                nodo.replaceWith(...partes.map((parte, indice) => {
+                    if (indice % 2 === 0) {
+                        return document.createTextNode(parte);
+                    }
+                    const marca = document.createElement("mark");
+                    marca.textContent = parte;
+                    return marca;
+                }));
             });
         }
     }
