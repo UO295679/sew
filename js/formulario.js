@@ -14,25 +14,32 @@ class Formulario {
 
         boton.addEventListener("click", this.analizar.bind(this));
 
-        // Los checkbox deben ser excluyentes
-        const casillas = document.querySelectorAll(
-            'input[name="hitos"]'
+        // Solo "Sin hitos" es excluyente con el resto de hitos.
+        // Los demás hitos se pueden combinar entre sí.
+        const sinHitos = document.querySelector(
+            'input[name="hitos"][value="sin_hitos"]'
         );
 
-        casillas.forEach(casilla => {
+        const otrosHitos = document.querySelectorAll(
+            'input[name="hitos"]:not([value="sin_hitos"])'
+        );
 
-            casilla.addEventListener("change", function () {
+        sinHitos.addEventListener("change", function () {
+
+            if (this.checked) {
+                otrosHitos.forEach(otro => {
+                    otro.checked = false;
+                });
+            }
+
+        });
+
+        otrosHitos.forEach(otro => {
+
+            otro.addEventListener("change", function () {
 
                 if (this.checked) {
-
-                    casillas.forEach(otraCasilla => {
-
-                        if (otraCasilla !== this) {
-                            otraCasilla.checked = false;
-                        }
-
-                    });
-
+                    sinHitos.checked = false;
                 }
 
             });
@@ -44,16 +51,22 @@ class Formulario {
 
         event.preventDefault();
 
-        this.puntuacion = 0;
-
         const form = event.target.closest("form");
+
+        // Al interceptar el click y cancelar el envío, el navegador no
+        // valida los campos "required"; se comprueba aquí de forma manual.
+        if (!form.reportValidity()) {
+            return;
+        }
+
+        this.puntuacion = 0;
 
         // Pregunta 1: número de etapa
         const numero = form.querySelector(
             'input[name="numero-etapa"]'
         ).value;
 
-        if (numero === "21") {
+        if (Number(numero) === 21) {
             this.puntuacion++;
         }
 
@@ -93,12 +106,18 @@ class Formulario {
             this.puntuacion++;
         }
 
-        // Pregunta 6: hitos
-        const hito = form.querySelector(
-            'input[name="hitos"]:checked'
-        );
+        // Pregunta 6: hitos (se pueden marcar varios)
+        const hitosMarcados = Array.from(
+            form.querySelectorAll('input[name="hitos"]:checked')
+        ).map(hito => hito.value);
 
-        if (hito && hito.value === "sprint") {
+        const hitosCorrectos = ["sprint"];
+
+        const aciertaHitos =
+            hitosMarcados.length === hitosCorrectos.length &&
+            hitosCorrectos.every(hito => hitosMarcados.includes(hito));
+
+        if (aciertaHitos) {
             this.puntuacion++;
         }
 
@@ -112,7 +131,7 @@ class Formulario {
             'input[name="longitud"]'
         ).value;
 
-        if (longitud === "112") {
+        if (Number(longitud) === 112) {
             this.puntuacion++;
         }
 
@@ -135,7 +154,17 @@ class Formulario {
 
     calificar() {
 
+        // Eliminar el resultado de intentos anteriores
+        const resultadoAnterior = document.querySelector(
+            "p.calificacion"
+        );
+
+        if (resultadoAnterior) {
+            resultadoAnterior.remove();
+        }
+
         const parrafo = document.createElement("p");
+        parrafo.classList.add("calificacion");
 
         parrafo.textContent =
             this.usuario + " has obtenido " +
@@ -145,18 +174,9 @@ class Formulario {
             " y tu descripción " +
             this.descripcion;
 
-        // Evitar acumular resultados de intentos anteriores
-        const resultadoAnterior = document.querySelector(
-            "p.calificacion"
-        );
+        const form = document.querySelector("form");
 
-        if (resultadoAnterior) {
-            resultadoAnterior.remove();
-        }
-
-        const formulario = document.querySelector("form");
-
-        formulario.insertAdjacentElement("afterend", parrafo);
+        form.insertAdjacentElement("afterend", parrafo);
     }
 }
 

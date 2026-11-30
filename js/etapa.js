@@ -320,7 +320,7 @@ class Etapa {
             elementoVideo.append(fuente);
 
             seccion.append(
-                $("<p></p>").text(video.textContent.trim())
+                $("<h4></h4>").text(video.textContent.trim())
             );
 
             seccion.append(elementoVideo);
@@ -341,7 +341,7 @@ class Etapa {
             elementoAudio.append(fuente);
 
             seccion.append(
-                $("<p></p>").text(sonido.textContent.trim())
+                $("<h4></h4>").text(sonido.textContent.trim())
             );
 
             seccion.append(elementoAudio);

@@ -8,6 +8,10 @@ class Noticias {
     // Buscar noticias utilizando TheNewsAPI
     buscar() {
 
+        // Reservar el sitio de las noticias (después del carrusel)
+        this.seccion = document.createElement("section");
+        document.querySelector("main").appendChild(this.seccion);
+
         let apiKey = "0yiS8E1F4JJhpIUpubRbBvxa1L7ZSWRQnVrz4l3y";
 
         // Parámetros de la petición
@@ -52,12 +56,10 @@ class Noticias {
     // Mostrar las noticias en el documento HTML
     mostrarNoticias(noticias) {
 
-        let seccion = document.createElement("section");
-
         let titulo = document.createElement("h2");
         titulo.textContent = "Noticias";
 
-        seccion.appendChild(titulo);
+        this.seccion.appendChild(titulo);
 
         noticias.forEach(noticia => {
 
@@ -80,7 +82,7 @@ class Noticias {
             articulo.appendChild(entradilla);
             articulo.appendChild(enlace);
 
-            seccion.appendChild(articulo);
+            this.seccion.appendChild(articulo);
         });
 
         document.querySelector("main").appendChild(seccion);
