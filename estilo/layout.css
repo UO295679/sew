@@ -53,15 +53,14 @@ section:has(article + article) > h3 {
     grid-column: 1 / -1;
 }
 
-/* DISTRIBUCIÓN GENERAL */
-
 /* Especificidad: 001 */
 body {
     display: grid;
     min-height: 100vh;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
         "cabecera"
-        "buscador"
+        "herramientas"
         "migas"
         "principal"
         "pie";
@@ -79,18 +78,27 @@ nav[aria-label="migas"] {
     grid-area: migas;
 }
 
+/* Especificidad: 002 */
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    flex-direction: row;
+    justify-self: end;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0.5em 1em;
+}
+
 /* Especificidad: 001 */
 search {
-    grid-area: buscador;
-    justify-self: end;
     padding: 0.5em;
-    margin: 0.5em 1em;
     border: 0.1em solid;
 }
 
 /* Especificidad: 001 */
 main {
     grid-area: principal;
+    min-width: 0;
 }
 
 /* Especificidad: 001 */
@@ -207,6 +215,13 @@ main img {
     height: auto;
 }
 
+/* Especificidad: 002 */
+main pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+}
+
 @media screen and (max-width: 1024px) {
 
     /* Especificidad: 003 */
@@ -264,14 +279,6 @@ main img {
     header > nav a {
         align-self: stretch;
     }
-
-    /* Especificidad: 002 */
-    /*main img {*/
-        /*ADVERTENCIA: redefinición de la propiedad con valor original max-width: 100%; */
-        /*ADVERTENCIA: redefinición de la propiedad con valor original height: auto; */
-        /*max-width: 100%;
-        height: auto;
-    }*/
 
     /* Especificidad: 002 */
     main video,
