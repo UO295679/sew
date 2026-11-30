@@ -30,11 +30,13 @@
             <a href="equipo.html" title="Información sobre el equipo Team Picnic PostNL">Equipo</a>
             <a href="etapa.html" title="Información detallada de la etapa">Etapa</a>
             <a href="meteorologia.html" title="Predicción meteorológica de la etapa">Meteorología</a>
-            <a href="clasificaciones.html" title="Clasificaciones de la carrera">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la carrera">Clasificaciones</a>
             <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
             <a href="ayuda.html" title="Ayuda y navegación del sitio web" aria-current="page">Ayuda</a>
         </nav>
     </header>
+    <!-- Herramientas -->
+    <div>
     <search aria-label="Buscador">
         <label for="busqueda">
         <img src="multimedia/buscador.png"
@@ -46,6 +48,14 @@
            aria-label="Buscar"
            placeholder="Buscar...">
     </search>
+    <a href="php/admin.php" title="Acceder a la administración">
+        <img src="multimedia/admin.png"
+             alt="icono admin"
+             width="16"
+             height="16">
+        Admin
+    </a>
+    </div>
     <nav aria-label="migas">
         <ol>
             <li><a href="index.html">Inicio</a></li>
@@ -75,11 +85,20 @@
             información sobre temperatura, sensación térmica, humedad, presión atmosférica, viento y horas de salida y puesta del sol, además del icono 
             que representa las condiciones meteorológicas.</p>
         <h3>Clasificaciones</h3>
-        <p>La página de clasificaciones está destinada a mostrar los resultados y las posiciones de los ciclistas y equipos de la carrera.</p>
+        <p>La página de clasificaciones permite consultar los resultados oficiales de las diferentes etapas de La Vuelta 2026.
+            Muestra la información de los corredores, incluyendo sus posiciones y tiempos correspondientes a cada etapa.
+            Los datos se obtienen de la base de datos del proyecto, que almacena las clasificaciones individuales de los
+            ciclistas desde la primera etapa hasta la etapa 21.</p>
         <h3>Juegos</h3>
         <p>La página de juegos ofrece actividades relacionadas con La Vuelta 2026 y con la información de la etapa seleccionada. Puedes realizar un formulario y mirar
             cuantas preguntas respondes correctamente.
         </p>
+        <h3>Administración</h3>
+        <p>La página de administración permite gestionar la base de datos del proyecto mediante un sistema de autenticación.
+            Una vez iniciada la sesión, se pueden realizar operaciones de creación, borrado y reinicialización de la base de
+            datos, así como cargar información procedente de archivos CSV, JSON y XML. También permite obtener las
+            clasificaciones de las etapas mediante el scraper de La Vuelta, utilizando un archivo CSV específico para la
+            etapa 21.</p>
     </section>
     </main>
     <footer>
