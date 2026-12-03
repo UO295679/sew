@@ -73,215 +73,223 @@
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.6120</longitudGeografica>
-                <latitud unidad="grados">37.1480</latitud>
-                <altitud unidad="m">670</altitud>
+                <longitudGeografica unidad="grados">-3.65108</longitudGeografica>
+                <latitud unidad="grados">37.15143</latitud>
+                <altitud unidad="m">665</altitud>
             </coordenadas>
-            <distanciaDesdeSalida unidad="km">4.5</distanciaDesdeSalida>
+            <distanciaDesdeSalida unidad="km">3.5</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.6210</longitudGeografica>
-                <latitud unidad="grados">37.1390</latitud>
-                <altitud unidad="m">650</altitud>
+                <longitudGeografica unidad="grados">-3.62438</longitudGeografica>
+                <latitud unidad="grados">37.13958</latitud>
+                <altitud unidad="m">660</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida unidad="km">6.8</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Granada</nombre>
+            <coordenadas>
+                <longitudGeografica unidad="grados">-3.60499</longitudGeografica>
+                <latitud unidad="grados">37.14513</latitud>
+                <altitud unidad="m">664</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">9.0</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.6350</longitudGeografica>
-                <latitud unidad="grados">37.1420</latitud>
-                <altitud unidad="m">645</altitud>
+                <longitudGeografica unidad="grados">-3.57283</longitudGeografica>
+                <latitud unidad="grados">37.14170</latitud>
+                <altitud unidad="m">710</altitud>
             </coordenadas>
-            <distanciaDesdeSalida unidad="km">13.5</distanciaDesdeSalida>
+            <distanciaDesdeSalida unidad="km">14.5</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
+            <nombre>La Zubia</nombre>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.6450</longitudGeografica>
-                <latitud unidad="grados">37.1510</latitud>
-                <altitud unidad="m">640</altitud>
+                <longitudGeografica unidad="grados">-3.58413</longitudGeografica>
+                <latitud unidad="grados">37.12016</latitud>
+                <altitud unidad="m">750</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">18.0</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.6620</longitudGeografica>
-                <latitud unidad="grados">37.1580</latitud>
-                <altitud unidad="m">630</altitud>
+                <longitudGeografica unidad="grados">-3.60621</longitudGeografica>
+                <latitud unidad="grados">37.11890</latitud>
+                <altitud unidad="m">745</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida unidad="km">20.9</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <coordenadas>
+                <longitudGeografica unidad="grados">-3.61851</longitudGeografica>
+                <latitud unidad="grados">37.11314</latitud>
+                <altitud unidad="m">750</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">22.5</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
+            <nombre>Gójar</nombre>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.6780</longitudGeografica>
-                <latitud unidad="grados">37.1650</latitud>
-                <altitud unidad="m">625</altitud>
+                <longitudGeografica unidad="grados">-3.60493</longitudGeografica>
+                <latitud unidad="grados">37.10454</latitud>
+                <altitud unidad="m">746</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida unidad="km">24.7</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <coordenadas>
+                <longitudGeografica unidad="grados">-3.60589</longitudGeografica>
+                <latitud unidad="grados">37.07834</latitud>
+                <altitud unidad="m">770</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">27.0</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
+            <nombre>Otura</nombre>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.6980</longitudGeografica>
-                <latitud unidad="grados">37.1750</latitud>
-                <altitud unidad="m">600</altitud>
+                <longitudGeografica unidad="grados">-3.63956</longitudGeografica>
+                <latitud unidad="grados">37.08973</latitud>
+                <altitud unidad="m">793</altitud>
             </coordenadas>
-            <distanciaDesdeSalida unidad="km">31.5</distanciaDesdeSalida>
+            <distanciaDesdeSalida unidad="km">30.8</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.7180</longitudGeografica>
-                <latitud unidad="grados">37.1890</latitud>
-                <altitud unidad="m">582</altitud>
+                <longitudGeografica unidad="grados">-3.64750</longitudGeografica>
+                <latitud unidad="grados">37.10011</latitud>
+                <altitud unidad="m">740</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida unidad="km">33.1</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <coordenadas>
+                <longitudGeografica unidad="grados">-3.64099</longitudGeografica>
+                <latitud unidad="grados">37.11055</latitud>
+                <altitud unidad="m">700</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">36.0</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.7500</longitudGeografica>
-                <latitud unidad="grados">37.1920</latitud>
-                <altitud unidad="m">570</altitud>
+                <longitudGeografica unidad="grados">-3.64448</longitudGeografica>
+                <latitud unidad="grados">37.12752</latitud>
+                <altitud unidad="m">660</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">40.5</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
+            <nombre>Cúllar Vega</nombre>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.7750</longitudGeografica>
-                <latitud unidad="grados">37.1980</latitud>
-                <altitud unidad="m">560</altitud>
+                <longitudGeografica unidad="grados">-3.66611</longitudGeografica>
+                <latitud unidad="grados">37.15380</latitud>
+                <altitud unidad="m">644</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">45.0</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.7920</longitudGeografica>
-                <latitud unidad="grados">37.2150</latitud>
-                <altitud unidad="m">555</altitud>
+                <longitudGeografica unidad="grados">-3.68409</longitudGeografica>
+                <latitud unidad="grados">37.16318</latitud>
+                <altitud unidad="m">615</altitud>
             </coordenadas>
-            <distanciaDesdeSalida unidad="km">49.5</distanciaDesdeSalida>
+            <distanciaDesdeSalida unidad="km">47.8</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.7650</longitudGeografica>
-                <latitud unidad="grados">37.2250</latitud>
-                <altitud unidad="m">562</altitud>
+                <longitudGeografica unidad="grados">-3.69062</longitudGeografica>
+                <latitud unidad="grados">37.17367</latitud>
+                <altitud unidad="m">600</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida unidad="km">49.0</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Santa Fe</nombre>
+            <coordenadas>
+                <longitudGeografica unidad="grados">-3.71132</longitudGeografica>
+                <latitud unidad="grados">37.19409</latitud>
+                <altitud unidad="m">585</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida unidad="km">51.5</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <coordenadas>
+                <longitudGeografica unidad="grados">-3.71319</longitudGeografica>
+                <latitud unidad="grados">37.20919</latitud>
+                <altitud unidad="m">600</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">54.0</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.7420</longitudGeografica>
-                <latitud unidad="grados">37.2360</latitud>
-                <altitud unidad="m">570</altitud>
+                <longitudGeografica unidad="grados">-3.68098</longitudGeografica>
+                <latitud unidad="grados">37.21528</latitud>
+                <altitud unidad="m">640</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">58.5</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
+            <nombre>Granada</nombre>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.7150</longitudGeografica>
-                <latitud unidad="grados">37.2320</latitud>
-                <altitud unidad="m">585</altitud>
+                <longitudGeografica unidad="grados">-3.61468</longitudGeografica>
+                <latitud unidad="grados">37.18572</latitud>
+                <altitud unidad="m">672</altitud>
             </coordenadas>
-            <distanciaDesdeSalida unidad="km">63.0</distanciaDesdeSalida>
+            <distanciaDesdeSalida unidad="km">64.6</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <nombre>Granada (primer paso por Meta)</nombre>
+            <coordenadas>
+                <longitudGeografica unidad="grados">-3.59295</longitudGeografica>
+                <latitud unidad="grados">37.16880</latitud>
+                <altitud unidad="m">675</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida unidad="km">70.2</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.6910</longitudGeografica>
-                <latitud unidad="grados">37.2280</latitud>
-                <altitud unidad="m">600</altitud>
-            </coordenadas>
-            <distanciaDesdeSalida unidad="km">67.5</distanciaDesdeSalida>
-        </puntoAnonimo>
-
-        <puntoAnonimo>
-            <coordenadas>
-                <longitudGeografica unidad="grados">-3.6700</longitudGeografica>
-                <latitud unidad="grados">37.2220</latitud>
-                <altitud unidad="m">608</altitud>
-            </coordenadas>
-            <distanciaDesdeSalida unidad="km">72.0</distanciaDesdeSalida>
-        </puntoAnonimo>
-
-        <puntoAnonimo>
-            <coordenadas>
-                <longitudGeografica unidad="grados">-3.6540</longitudGeografica>
-                <latitud unidad="grados">37.2180</latitud>
-                <altitud unidad="m">615</altitud>
+                <longitudGeografica unidad="grados">-3.59786</longitudGeografica>
+                <latitud unidad="grados">37.16605</latitud>
+                <altitud unidad="m">690</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">76.5</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.6300</longitudGeografica>
-                <latitud unidad="grados">37.2050</latitud>
-                <altitud unidad="m">630</altitud>
-            </coordenadas>
-            <distanciaDesdeSalida unidad="km">81.0</distanciaDesdeSalida>
-        </puntoAnonimo>
-
-        <puntoAnonimo>
-            <coordenadas>
-                <longitudGeografica unidad="grados">-3.6010</longitudGeografica>
-                <latitud unidad="grados">37.1950</latitud>
-                <altitud unidad="m">650</altitud>
-            </coordenadas>
-            <distanciaDesdeSalida unidad="km">85.5</distanciaDesdeSalida>
-        </puntoAnonimo>
-
-        <puntoAnonimo>
-            <coordenadas>
-                <longitudGeografica unidad="grados">-3.5840</longitudGeografica>
-                <latitud unidad="grados">37.1820</latitud>
-                <altitud unidad="m">670</altitud>
+                <longitudGeografica unidad="grados">-3.57656</longitudGeografica>
+                <latitud unidad="grados">37.16341</latitud>
+                <altitud unidad="m">676</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">94.0</distanciaDesdeSalida>
         </puntoAnonimo>
 
         <puntoAnonimo>
             <coordenadas>
-                <longitudGeografica unidad="grados">-3.5840</longitudGeografica>
-                <latitud unidad="grados">37.1200</latitud>
-                <altitud unidad="m">770</altitud>
-            </coordenadas>
-            <distanciaDesdeSalida unidad="km">98.5</distanciaDesdeSalida>
-        </puntoAnonimo>
-
-        <puntoAnonimo>
-            <coordenadas>
-                <longitudGeografica unidad="grados">-3.5910</longitudGeografica>
-                <latitud unidad="grados">37.1450</latitud>
-                <altitud unidad="m">710</altitud>
-            </coordenadas>
-            <distanciaDesdeSalida unidad="km">102.0</distanciaDesdeSalida>
-        </puntoAnonimo>
-
-        <puntoAnonimo>
-            <coordenadas>
-                <longitudGeografica unidad="grados">-3.6010</longitudGeografica>
-                <latitud unidad="grados">37.1620</latitud>
-                <altitud unidad="m">685</altitud>
-            </coordenadas>
-            <distanciaDesdeSalida unidad="km">105.5</distanciaDesdeSalida>
-        </puntoAnonimo>
-
-        <puntoAnonimo>
-            <coordenadas>
-                <longitudGeografica unidad="grados">-3.5980</longitudGeografica>
-                <latitud unidad="grados">37.1660</latitud>
+                <longitudGeografica unidad="grados">-3.60955</longitudGeografica>
+                <latitud unidad="grados">37.17572</latitud>
                 <altitud unidad="m">680</altitud>
             </coordenadas>
             <distanciaDesdeSalida unidad="km">109.0</distanciaDesdeSalida>

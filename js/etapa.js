@@ -252,9 +252,7 @@ class Etapa {
 
                 const elemento = $("<li></li>");
 
-                elemento.text(
-                    posicion + ". " + nombre
-                );
+                elemento.text(nombre);
 
                 if (clasificacion.tipo === "corredor") {
                     const equipo = this.obtenerTexto(
@@ -358,7 +356,7 @@ class Etapa {
         );
 
         const imagen = $("<img></img>")
-            .attr("src", "xml/altimetria.svg")
+            .attr("src", "xml/altimetria.svg?t=" + Date.now())
             .attr("alt", "Gráfico de altimetría de la etapa 21");
 
         seccion.append(imagen);
@@ -383,7 +381,7 @@ class CargadorKML {
     }
 
     leerArchivoKML() {
-        fetch(this.ruta_kml)
+        fetch(this.ruta_kml + "?t=" + Date.now())
             .then(respuesta => {
                 if (!respuesta.ok) {
                     throw new Error(

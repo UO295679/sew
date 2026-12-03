@@ -3,7 +3,6 @@
   <Document>
     <name>Carrefour Granada a Granada</name>
 
-    <!-- Estilo para la línea del recorrido -->
     <Style id="redLine">
       <LineStyle>
         <color>ff0000ff</color>
@@ -11,10 +10,8 @@
       </LineStyle>
     </Style>
 
-    <!-- Estilo Rojo: Salida y Meta -->
     <Style id="redPin">
       <IconStyle>
-        <color>ff0000ff</color>
         <scale>1.1</scale>
         <Icon>
           <href>http://maps.google.com/mapfiles/kml/pushpin/red-pushpin.png</href>
@@ -22,10 +19,8 @@
       </IconStyle>
     </Style>
 
-    <!-- Estilo Verde: Puertos de Montaña -->
     <Style id="greenPin">
       <IconStyle>
-        <color>ff008000</color>
         <scale>1.1</scale>
         <Icon>
           <href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href>
@@ -33,10 +28,8 @@
       </IconStyle>
     </Style>
 
-    <!-- Estilo Azul: Sprints Intermedios -->
     <Style id="bluePin">
       <IconStyle>
-        <color>ffff0000</color>
         <scale>1.1</scale>
         <Icon>
           <href>http://maps.google.com/mapfiles/kml/pushpin/blue-pushpin.png</href>
@@ -44,10 +37,8 @@
       </IconStyle>
     </Style>
 
-    <!-- Estilo Amarillo: Puntos con Kilometraje -->
     <Style id="yellowPin">
       <IconStyle>
-        <color>ff00ffff</color>
         <scale>0.9</scale>
         <Icon>
           <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
@@ -55,41 +46,39 @@
       </IconStyle>
     </Style>
 
-    <!-- Trazado de la ruta (clampToGround para evitar muros 3D) -->
     <Placemark>
       <name>Ruta de la Etapa</name>
       <styleUrl>#redLine</styleUrl>
       <LineString>
-        <tessellate>1</tessellate>
         <altitudeMode>relativeToGround</altitudeMode>
         <coordinates>
-          -3.60759,37.15443,680
-          -3.591533,37.170686,675
-          -3.6120,37.1480,670
-          -3.6210,37.1390,650
-          -3.6350,37.1420,645
-          -3.6450,37.1510,640
-          -3.6620,37.1580,630
-          -3.6780,37.1650,625
-          -3.6980,37.1750,600
-          -3.7180,37.1890,582
-          -3.7500,37.1920,570
-          -3.7750,37.1980,560
-          -3.7920,37.2150,555
-          -3.7650,37.2250,562
-          -3.7420,37.2360,570
-          -3.7150,37.2320,585
-          -3.6910,37.2280,600
-          -3.6700,37.2220,608
-          -3.6540,37.2180,615
-          -3.6300,37.2050,630
-          -3.6010,37.1950,650
-          -3.5840,37.1820,670
-          -3.5840,37.1200,770
-          -3.5910,37.1450,710
-          -3.6010,37.1620,685
-          -3.5980,37.1660,680
-          -3.5947512,37.1697044,675
+          -3.60759,37.15443,40
+          -3.65108,37.15143,40
+          -3.62438,37.13958,40
+          -3.60499,37.14513,40
+          -3.57283,37.14170,40
+          -3.58413,37.12016,40
+          -3.60621,37.11890,40
+          -3.61851,37.11314,40
+          -3.60493,37.10454,40
+          -3.60589,37.07834,40
+          -3.63956,37.08973,40
+          -3.64750,37.10011,40
+          -3.64099,37.11055,40
+          -3.64448,37.12752,40
+          -3.66611,37.15380,40
+          -3.68409,37.16318,40
+          -3.69062,37.17367,40
+          -3.71132,37.19409,40
+          -3.71319,37.20919,40
+          -3.68098,37.21528,40
+          -3.61468,37.18572,40
+          -3.59295,37.16880,40
+          -3.59786,37.16605,40
+          -3.591533,37.170686,40
+          -3.57656,37.16341,40
+          -3.60955,37.17572,40
+          -3.5947512,37.1697044,40
         </coordinates>
       </LineString>
     </Placemark>
@@ -103,42 +92,50 @@
     </Placemark>
 
     <Placemark>
-      <name>Sprint: Sprint intermedio - Granada (KM 92.4)</name>
-      <styleUrl>#bluePin</styleUrl>
+      <name>KM 3.5</name>
+      <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.591533,37.17078600000001,675.0</coordinates>
+        <coordinates>-3.65108,37.15143,665</coordinates>
       </Point>
     </Placemark>
 
     <Placemark>
-      <name>KM 4.5</name>
+      <name>KM 6.8</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.6120,37.1480,670</coordinates>
+        <coordinates>-3.62438,37.13958,660</coordinates>
       </Point>
     </Placemark>
 
     <Placemark>
-      <name>KM 9.0</name>
+      <name>Granada (KM 9.0)</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.6210,37.1390,650</coordinates>
+        <coordinates>-3.60499,37.14513,664</coordinates>
       </Point>
     </Placemark>
 
     <Placemark>
-      <name>KM 13.5</name>
+      <name>KM 14.5</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.6350,37.1420,645</coordinates>
+        <coordinates>-3.57283,37.1417,710</coordinates>
       </Point>
     </Placemark>
 
     <Placemark>
-      <name>KM 18.0</name>
+      <name>La Zubia (KM 18.0)</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.6450,37.1510,640</coordinates>
+        <coordinates>-3.58413,37.12016,750</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>KM 20.9</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <coordinates>-3.60621,37.1189,745</coordinates>
       </Point>
     </Placemark>
 
@@ -146,7 +143,15 @@
       <name>KM 22.5</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.6620,37.1580,630</coordinates>
+        <coordinates>-3.61851,37.11314,750</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Gójar (KM 24.7)</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <coordinates>-3.60493,37.10454,746</coordinates>
       </Point>
     </Placemark>
 
@@ -154,15 +159,23 @@
       <name>KM 27.0</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.6780,37.1650,625</coordinates>
+        <coordinates>-3.60589,37.07834,770</coordinates>
       </Point>
     </Placemark>
 
     <Placemark>
-      <name>KM 31.5</name>
+      <name>Otura (KM 30.8)</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.6980,37.1750,600</coordinates>
+        <coordinates>-3.63956,37.08973,793</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>KM 33.1</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <coordinates>-3.64750,37.10011,740</coordinates>
       </Point>
     </Placemark>
 
@@ -170,7 +183,7 @@
       <name>KM 36.0</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.7180,37.1890,582</coordinates>
+        <coordinates>-3.64099,37.11055,700</coordinates>
       </Point>
     </Placemark>
 
@@ -178,23 +191,39 @@
       <name>KM 40.5</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.7500,37.1920,570</coordinates>
+        <coordinates>-3.64448,37.12752,660</coordinates>
       </Point>
     </Placemark>
 
     <Placemark>
-      <name>KM 45.0</name>
+      <name>Cúllar Vega (KM 45.0)</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.7750,37.1980,560</coordinates>
+        <coordinates>-3.66611,37.1538,644</coordinates>
       </Point>
     </Placemark>
 
     <Placemark>
-      <name>KM 49.5</name>
+      <name>KM 47.8</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.7920,37.2150,555</coordinates>
+        <coordinates>-3.68409,37.16318,615</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>KM 49.0</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <coordinates>-3.69062,37.17367,600</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Santa Fe (KM 51.5)</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <coordinates>-3.71132,37.19409,585</coordinates>
       </Point>
     </Placemark>
 
@@ -202,7 +231,7 @@
       <name>KM 54.0</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.7650,37.2250,562</coordinates>
+        <coordinates>-3.71319,37.20919,600</coordinates>
       </Point>
     </Placemark>
 
@@ -210,31 +239,23 @@
       <name>KM 58.5</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.7420,37.2360,570</coordinates>
+        <coordinates>-3.68098,37.21528,640</coordinates>
       </Point>
     </Placemark>
 
     <Placemark>
-      <name>KM 63.0</name>
+      <name>Granada (KM 64.6)</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.7150,37.2320,585</coordinates>
+        <coordinates>-3.61468,37.18572,672</coordinates>
       </Point>
     </Placemark>
 
     <Placemark>
-      <name>KM 67.5</name>
+      <name>Granada (primer paso por Meta) (KM 70.2)</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.6910,37.2280,600</coordinates>
-      </Point>
-    </Placemark>
-
-    <Placemark>
-      <name>KM 72.0</name>
-      <styleUrl>#yellowPin</styleUrl>
-      <Point>
-        <coordinates>-3.6700,37.2220,608</coordinates>
+        <coordinates>-3.59295,37.1688,675</coordinates>
       </Point>
     </Placemark>
 
@@ -242,23 +263,15 @@
       <name>KM 76.5</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.6540,37.2180,615</coordinates>
+        <coordinates>-3.59786,37.16605,690</coordinates>
       </Point>
     </Placemark>
 
     <Placemark>
-      <name>KM 81.0</name>
-      <styleUrl>#yellowPin</styleUrl>
+      <name>Sprint: Sprint intermedio - Granada (KM 92.4)</name>
+      <styleUrl>#bluePin</styleUrl>
       <Point>
-        <coordinates>-3.6300,37.2050,630</coordinates>
-      </Point>
-    </Placemark>
-
-    <Placemark>
-      <name>KM 85.5</name>
-      <styleUrl>#yellowPin</styleUrl>
-      <Point>
-        <coordinates>-3.6010,37.1950,650</coordinates>
+        <coordinates>-3.591533,37.17078600000001,675</coordinates>
       </Point>
     </Placemark>
 
@@ -266,31 +279,7 @@
       <name>KM 94.0</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.5840,37.1820,670</coordinates>
-      </Point>
-    </Placemark>
-
-    <Placemark>
-      <name>KM 98.5</name>
-      <styleUrl>#yellowPin</styleUrl>
-      <Point>
-        <coordinates>-3.5840,37.1200,770</coordinates>
-      </Point>
-    </Placemark>
-
-    <Placemark>
-      <name>KM 102.0</name>
-      <styleUrl>#yellowPin</styleUrl>
-      <Point>
-        <coordinates>-3.5910,37.1450,710</coordinates>
-      </Point>
-    </Placemark>
-
-    <Placemark>
-      <name>KM 105.5</name>
-      <styleUrl>#yellowPin</styleUrl>
-      <Point>
-        <coordinates>-3.6010,37.1620,685</coordinates>
+        <coordinates>-3.57656,37.16341,676</coordinates>
       </Point>
     </Placemark>
 
@@ -298,7 +287,7 @@
       <name>KM 109.0</name>
       <styleUrl>#yellowPin</styleUrl>
       <Point>
-        <coordinates>-3.5980,37.1660,680</coordinates>
+        <coordinates>-3.60955,37.17572,680</coordinates>
       </Point>
     </Placemark>
 

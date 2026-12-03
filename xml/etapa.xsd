@@ -162,7 +162,7 @@
             <xs:sequence>
                 <xs:element ref="tns:fotografia"
                             minOccurs="1"
-                            maxOccurs="unbounded"/>
+                            maxOccurs="5"/>
             </xs:sequence>
         </xs:complexType>
     </xs:element>
@@ -184,7 +184,7 @@
             <xs:sequence>
                 <xs:element ref="tns:video"
                             minOccurs="1"
-                            maxOccurs="unbounded"/>
+                            maxOccurs="3"/>
             </xs:sequence>
         </xs:complexType>
     </xs:element>
@@ -206,7 +206,7 @@
             <xs:sequence>
                 <xs:element ref="tns:sonido"
                             minOccurs="1"
-                            maxOccurs="unbounded"/>
+                            maxOccurs="3"/>
             </xs:sequence>
         </xs:complexType>
     </xs:element>
@@ -447,6 +447,8 @@
             <xs:enumeration value="llana"/>
             <xs:enumeration value="mediaMontaña"/>
             <xs:enumeration value="montaña"/>
+            <xs:enumeration value="contrarrelojIndividual"/>
+            <xs:enumeration value="contrarrelojPorEquipos"/>
         </xs:restriction>
     </xs:simpleType>
 

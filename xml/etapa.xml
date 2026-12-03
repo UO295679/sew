@@ -15,7 +15,7 @@
 
     <desnivel unidad="m">1217</desnivel>
 
-    <tipo>llana</tipo>
+    <tipo valor="montaña"/>
 
     <salida>
         <lugar>Carrefour Granada</lugar>

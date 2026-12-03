@@ -1,13 +1,105 @@
-<svg width="800" height="450" xmlns="http://www.w3.org/2000/svg">
-  <polyline points="60.00,198.14 87.32,213.49 114.64,244.19 141.96,251.86 169.29,259.53 196.61,274.88 223.93,282.56 251.25,320.93 278.57,348.56 305.89,366.98 333.21,382.33 360.54,390.00 387.86,379.26 415.18,366.98 442.50,343.95 469.82,320.93 497.14,308.65 524.46,297.91 551.79,274.88 579.11,244.19 621.00,205.81 630.71,213.49 658.04,60.00 679.29,152.09 700.54,190.47 721.79,198.14 740.00,205.81" style="fill:none;stroke:red;stroke-width:2"/>
-  <!-- Salida: Línea vertical -->
-  <line x1="60.00" y1="390" x2="60.00" y2="198.14" stroke="red" stroke-width="1.5" stroke-dasharray="3,3"/>
-  <text x="75.00" y="294.07" font-family="Arial" font-size="12" fill="red" font-weight="bold" transform="rotate(-90, 75.00, 294.07)" text-anchor="middle">Salida: Carrefour Granada</text>
-  <!-- Meta: Línea vertical -->
-  <line x1="740.00" y1="390" x2="740.00" y2="205.81" stroke="red" stroke-width="1.5" stroke-dasharray="3,3"/>
-  <text x="730.00" y="297.91" font-family="Arial" font-size="12" fill="red" font-weight="bold" transform="rotate(-90, 730.00, 297.91)" text-anchor="middle">Llegada: Granada</text>
-  <!-- Eje X (Distancia) -->
-  <line x1="60" y1="390" x2="740" y2="390" stroke="black" stroke-width="1.5"/>
-  <!-- Eje Y (Altitud) -->
-  <line x1="60" y1="390" x2="60" y2="60" stroke="black" stroke-width="1.5"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="640"
+     height="299"
+     viewBox="0 0 1500 700">
+  <rect width="100%" height="100%" fill="white"/>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #222; }
+    .eje { stroke: #333; stroke-width: 1.5; }
+    .rejilla { stroke: #cccccc; stroke-width: 0.8; stroke-dasharray: 3,4; }
+    .etiqueta { font-size: 12px; }
+    .hito { font-size: 11px; }
+  </style>
+<line class="eje" x1="85" y1="525" x2="1445" y2="525"/>
+<line class="eje" x1="85" y1="185" x2="85" y2="525"/>
+<line class="rejilla" x1="85.00" y1="185" x2="85.00" y2="525"/>
+<line class="eje" x1="85.00" y1="525" x2="85.00" y2="531"/>
+<text class="etiqueta" x="85.00" y="548" text-anchor="middle">0</text>
+<line class="rejilla" x1="206.43" y1="185" x2="206.43" y2="525"/>
+<line class="eje" x1="206.43" y1="525" x2="206.43" y2="531"/>
+<text class="etiqueta" x="206.43" y="548" text-anchor="middle">10</text>
+<line class="rejilla" x1="327.86" y1="185" x2="327.86" y2="525"/>
+<line class="eje" x1="327.86" y1="525" x2="327.86" y2="531"/>
+<text class="etiqueta" x="327.86" y="548" text-anchor="middle">20</text>
+<line class="rejilla" x1="449.29" y1="185" x2="449.29" y2="525"/>
+<line class="eje" x1="449.29" y1="525" x2="449.29" y2="531"/>
+<text class="etiqueta" x="449.29" y="548" text-anchor="middle">30</text>
+<line class="rejilla" x1="570.71" y1="185" x2="570.71" y2="525"/>
+<line class="eje" x1="570.71" y1="525" x2="570.71" y2="531"/>
+<text class="etiqueta" x="570.71" y="548" text-anchor="middle">40</text>
+<line class="rejilla" x1="692.14" y1="185" x2="692.14" y2="525"/>
+<line class="eje" x1="692.14" y1="525" x2="692.14" y2="531"/>
+<text class="etiqueta" x="692.14" y="548" text-anchor="middle">50</text>
+<line class="rejilla" x1="813.57" y1="185" x2="813.57" y2="525"/>
+<line class="eje" x1="813.57" y1="525" x2="813.57" y2="531"/>
+<text class="etiqueta" x="813.57" y="548" text-anchor="middle">60</text>
+<line class="rejilla" x1="935.00" y1="185" x2="935.00" y2="525"/>
+<line class="eje" x1="935.00" y1="525" x2="935.00" y2="531"/>
+<text class="etiqueta" x="935.00" y="548" text-anchor="middle">70</text>
+<line class="rejilla" x1="1056.43" y1="185" x2="1056.43" y2="525"/>
+<line class="eje" x1="1056.43" y1="525" x2="1056.43" y2="531"/>
+<text class="etiqueta" x="1056.43" y="548" text-anchor="middle">80</text>
+<line class="rejilla" x1="1177.86" y1="185" x2="1177.86" y2="525"/>
+<line class="eje" x1="1177.86" y1="525" x2="1177.86" y2="531"/>
+<text class="etiqueta" x="1177.86" y="548" text-anchor="middle">90</text>
+<line class="rejilla" x1="1299.29" y1="185" x2="1299.29" y2="525"/>
+<line class="eje" x1="1299.29" y1="525" x2="1299.29" y2="531"/>
+<text class="etiqueta" x="1299.29" y="548" text-anchor="middle">100</text>
+<line class="rejilla" x1="1420.71" y1="185" x2="1420.71" y2="525"/>
+<line class="eje" x1="1420.71" y1="525" x2="1420.71" y2="531"/>
+<text class="etiqueta" x="1420.71" y="548" text-anchor="middle">110</text>
+<line class="eje" x1="1445.00" y1="525" x2="1445.00" y2="531"/>
+<text class="etiqueta" x="1445.00" y="548" text-anchor="middle">112</text>
+<text x="765.00" y="573" text-anchor="middle" font-size="14" font-weight="bold">Distancia (km)</text>
+<line class="rejilla" x1="85" y1="472.32" x2="1445" y2="472.32"/>
+<line class="eje" x1="79" y1="472.32" x2="85" y2="472.32"/>
+<text class="etiqueta" x="73" y="476.32" text-anchor="end">600</text>
+<line class="rejilla" x1="85" y1="406.41" x2="1445" y2="406.41"/>
+<line class="eje" x1="79" y1="406.41" x2="85" y2="406.41"/>
+<text class="etiqueta" x="73" y="410.41" text-anchor="end">650</text>
+<line class="rejilla" x1="85" y1="340.50" x2="1445" y2="340.50"/>
+<line class="eje" x1="79" y1="340.50" x2="85" y2="340.50"/>
+<text class="etiqueta" x="73" y="344.50" text-anchor="end">700</text>
+<line class="rejilla" x1="85" y1="274.59" x2="1445" y2="274.59"/>
+<line class="eje" x1="79" y1="274.59" x2="85" y2="274.59"/>
+<text class="etiqueta" x="73" y="278.59" text-anchor="end">750</text>
+<line class="rejilla" x1="85" y1="208.68" x2="1445" y2="208.68"/>
+<line class="eje" x1="79" y1="208.68" x2="85" y2="208.68"/>
+<text class="etiqueta" x="73" y="212.68" text-anchor="end">800</text>
+<text x="25" y="355.00" text-anchor="middle" font-size="14" font-weight="bold" transform="rotate(-90 25 355.00)">Altitud (m)</text>
+<polygon points="85.00,366.86 127.50,386.64 167.57,393.23 194.29,387.96 261.07,327.32 303.57,274.59 338.79,281.18 358.21,274.59 384.93,279.86 412.86,248.22 459.00,217.90 486.93,287.77 522.14,340.50 576.79,393.23 631.43,414.32 665.43,452.55 680.00,472.32 710.36,492.10 740.71,472.32 795.36,419.59 869.43,377.41 937.43,373.46 1013.93,353.68 1207.00,373.46 1226.43,372.14 1408.57,366.86 1445.00,373.46 1445.00,525.00 85.00,525.00" fill="#d71920" stroke="#b5121b" stroke-width="1.5"/>
+<line x1="1207.00" y1="60" x2="1207.00" y2="373.46" stroke="#777" stroke-width="0.8"/>
+<circle cx="1207.00" cy="48.00" r="11" fill="#168ac4"/>
+<text x="1207.00" y="52.00" text-anchor="middle" font-size="12" font-weight="bold" fill="white" style="fill:white">S</text>
+<text class="hito" x="1191.00" y="170" text-anchor="end" transform="rotate(-90 1191.00 170)">Sprint intermedio - Granada</text>
+<line x1="194.29" y1="165" x2="194.29" y2="387.96" stroke="#777" stroke-width="0.8"/>
+<circle cx="194.29" cy="387.96" r="3" fill="#555"/>
+<text class="hito" x="210.29" y="170" text-anchor="end" transform="rotate(-90 210.29 170)">Granada</text>
+<line x1="303.57" y1="165" x2="303.57" y2="274.59" stroke="#777" stroke-width="0.8"/>
+<circle cx="303.57" cy="274.59" r="3" fill="#555"/>
+<text class="hito" x="319.57" y="170" text-anchor="end" transform="rotate(-90 319.57 170)">La Zubia</text>
+<line x1="384.93" y1="165" x2="384.93" y2="279.86" stroke="#777" stroke-width="0.8"/>
+<circle cx="384.93" cy="279.86" r="3" fill="#555"/>
+<text class="hito" x="400.93" y="170" text-anchor="end" transform="rotate(-90 400.93 170)">Gójar</text>
+<line x1="459.00" y1="165" x2="459.00" y2="217.90" stroke="#777" stroke-width="0.8"/>
+<circle cx="459.00" cy="217.90" r="3" fill="#555"/>
+<text class="hito" x="475.00" y="170" text-anchor="end" transform="rotate(-90 475.00 170)">Otura</text>
+<line x1="631.43" y1="165" x2="631.43" y2="414.32" stroke="#777" stroke-width="0.8"/>
+<circle cx="631.43" cy="414.32" r="3" fill="#555"/>
+<text class="hito" x="647.43" y="170" text-anchor="end" transform="rotate(-90 647.43 170)">Cúllar Vega</text>
+<line x1="710.36" y1="165" x2="710.36" y2="492.10" stroke="#777" stroke-width="0.8"/>
+<circle cx="710.36" cy="492.10" r="3" fill="#555"/>
+<text class="hito" x="726.36" y="170" text-anchor="end" transform="rotate(-90 726.36 170)">Santa Fe</text>
+<line x1="869.43" y1="165" x2="869.43" y2="377.41" stroke="#777" stroke-width="0.8"/>
+<circle cx="869.43" cy="377.41" r="3" fill="#555"/>
+<text class="hito" x="853.43" y="170" text-anchor="end" transform="rotate(-90 853.43 170)">Granada</text>
+<line x1="937.43" y1="165" x2="937.43" y2="373.46" stroke="#777" stroke-width="0.8"/>
+<circle cx="937.43" cy="373.46" r="3" fill="#555"/>
+<text class="hito" x="921.43" y="170" text-anchor="end" transform="rotate(-90 921.43 170)">Granada (primer paso por Meta)</text>
+<line x1="85.00" y1="366.86" x2="85.00" y2="525" stroke="#333" stroke-width="1"/>
+<text x="103.00" y="553" font-size="12" font-weight="bold" text-anchor="end" transform="rotate(-90 103.00 553)">Carrefour Granada</text>
+<line x1="1445.00" y1="373.46" x2="1445.00" y2="525" stroke="#333" stroke-width="1"/>
+<text x="1427.00" y="553" font-size="12" font-weight="bold" text-anchor="end" transform="rotate(-90 1427.00 553)">Granada</text>
+<text x="750.0" y="680" text-anchor="middle" font-size="16" font-weight="bold">Desnivel positivo: 1217 m</text>
 </svg>

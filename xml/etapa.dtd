@@ -23,7 +23,10 @@
     unidad CDATA #REQUIRED
 >
 
-<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT tipo EMPTY>
+<!ATTLIST tipo valor
+    (llana|montaña|contrarrelojIndividual|contrarrelojPorEquipos|mediaMontaña)
+    #REQUIRED>
 
 
 <!-- SALIDA Y LLEGADA -->
