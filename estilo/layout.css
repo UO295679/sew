@@ -106,8 +106,6 @@ footer {
     grid-area: pie;
 }
 
-/* CABECERA Y NAVEGACIÓN */
-
 /* Especificidad: 001 */
 header {
     display: flex;
@@ -138,8 +136,6 @@ header > button {
     display: none;
 }
 
-/* PIE DE PÁGINA */
-
 /* Especificidad: 001 */
 footer {
     display: flex;
@@ -149,8 +145,6 @@ footer {
     text-align: center;
     padding: 1em;
 }
-
-/* FORMULARIOS */
 
 /* Especificidad: 001 */
 form {
@@ -202,6 +196,7 @@ form > fieldset > button {
     margin-top: 1em;
     box-sizing: border-box;
 }
+
 /* Especificidad: 003 */
 main > section > div {
     width: 100%;
@@ -222,6 +217,11 @@ main pre {
     max-width: 100%;
 }
 
+/* Especificidad: 012 */
+main p.calificacion {
+    overflow-wrap: anywhere;
+}
+
 @media screen and (max-width: 1024px) {
 
     /* Especificidad: 003 */
@@ -230,8 +230,8 @@ main pre {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    /* Especificidad: 001 */
-    header {
+    /* Especificidad: 001, 002 */
+    header, div:has(search) {
         flex-direction: column;
     }
 
