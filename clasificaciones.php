@@ -49,19 +49,19 @@ $contenidoMain = $controlador->obtenerContenidoMain();
     <search aria-label="Buscador">
         <label for="busqueda">
         <img src="multimedia/buscador.png"
-             alt="icono lupa">
+             alt="icono lupa" />
         </label>
 
         <input type="search"
            id="busqueda"
            aria-label="Buscar"
-           placeholder="Buscar...">
+           placeholder="Buscar..." />
     </search>
     <a href="php/admin.php" title="Acceder a la administración">
         <img src="multimedia/admin.png"
              alt="icono admin"
              width="16"
-             height="16">
+             height="16" />
         Admin
     </a>
     </div>

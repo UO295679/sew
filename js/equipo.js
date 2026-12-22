@@ -1,3 +1,30 @@
+"use strict";
+
+class Ciclista {
+    constructor(dorsal, nacionalidad, nacionalidad_codigo,
+                nombre, apellidos, fecha_nacimiento) {
+
+        this.dorsal = dorsal;
+        this.nacionalidad = nacionalidad;
+        this.nacionalidad_codigo = nacionalidad_codigo;
+        this.nombre = nombre;
+        this.apellidos = apellidos;
+        this.fecha_nacimiento = fecha_nacimiento;
+    }
+
+    getNombreCompleto() {
+        return this.nombre + " - " + this.apellidos;
+    }
+
+    getDorsal() {
+        return this.dorsal;
+    }
+
+    getInformacionAdicional() {
+        return this.fecha_nacimiento + ", " + this.nacionalidad;
+    }
+}
+
 class Equipo {
     constructor(nombre, codigoUCI, pais) {
         this.nombre = nombre;
@@ -6,6 +33,7 @@ class Equipo {
         this.director = "";
         this.categoria = "";
         this.paginaWeb = "";
+        this.alineacion = [];
     }
 
     rellenarAtributos() {
@@ -43,62 +71,93 @@ class Equipo {
         seccion.appendChild(parrafo);
     }
 
-    // Crear la alineación completa de corredores
-    mostrarCiclistas(corredores, seccion) {
+    async leerEquipo() {
+        try {
+            const respuesta = await fetch("js/lavuelta.json");
 
-        // Crear el encabezado
-        let encabezado = document.createElement("h3");
-        encabezado.textContent = "Alineación de corredores";
-        seccion.appendChild(encabezado);
+            if (!respuesta.ok) {
+                throw new Error("No se pudo leer lavuelta.json");
+            }
 
-        // Ordenar los corredores por dorsal
-        corredores.sort(function(a, b) {
-            return a.dorsal - b.dorsal;
+            const datos = await respuesta.json();
+
+            const equipo = datos.equipos.find(
+                e => e.codigo_uci === this.codigoUCI
+            );
+
+            if (!equipo || !equipo.corredores.length) {
+                throw new Error("No hay corredores para " + this.codigoUCI);
+            }
+
+            this.alinearCiclistas(equipo.corredores);
+            this.mostrarAlineacion();
+
+        } catch (error) {
+            console.error(error);
+
+            const aviso = document.createElement("p");
+            aviso.textContent =
+                "No se ha podido cargar la alineación del equipo.";
+
+            document.querySelector("main").appendChild(aviso);
+        }
+    }
+
+    alinearCiclistas(corredores) {
+        this.alineacion = [];
+
+        corredores.forEach(corredor => {
+            const ciclista = new Ciclista(
+                corredor.dorsal,
+                corredor.nacionalidad,
+                corredor.nacionalidad_codigo,
+                corredor.nombre,
+                corredor.apellidos,
+                corredor.fecha_nacimiento
+            );
+
+            this.alineacion.push(ciclista);
         });
 
-        // Crear un artículo para cada corredor
-        corredores.forEach(function(ciclista) {
+        // Ordenar los ciclistas por dorsal
+        this.alineacion.sort((a, b) => a.getDorsal() - b.getDorsal());
+    }
 
-            let articulo = document.createElement("article");
+    mostrarAlineacion() {
+        const seccion = document.createElement("section");
 
-            // Nombre del corredor
-            let nombre = document.createElement("h4");
-            nombre.textContent =
-                ciclista.nombre + " " + ciclista.apellidos;
+        const titulo = document.createElement("h3");
+        titulo.textContent = "Alineación de corredores";
+        seccion.appendChild(titulo);
 
-            articulo.appendChild(nombre);
+        this.alineacion.forEach(ciclista => {
+            const articulo = document.createElement("article");
 
-            // Imagen del corredor
-            let imagen = document.createElement("img");
+            const nombre = document.createElement("h4");
+            nombre.textContent = ciclista.getNombreCompleto();
+
+            const imagen = document.createElement("img");
             imagen.src = "multimedia/ciclista-generico.png";
             imagen.alt = "Icono genérico de un ciclista";
             imagen.width = 128;
             imagen.height = 128;
 
-            articulo.appendChild(imagen);
+            const dorsal = document.createElement("p");
+            dorsal.textContent = ciclista.getDorsal();
 
-            // Dorsal
-            let dorsal = document.createElement("p");
-            dorsal.textContent = ciclista.dorsal;
+            const informacion = document.createElement("p");
+            informacion.textContent = ciclista.getInformacionAdicional();
 
-            articulo.appendChild(dorsal);
-
-            // Fecha de nacimiento y nacionalidad
-            let informacion = document.createElement("p");
-            informacion.textContent =
-                ciclista.fecha_nacimiento + " – " +
-                ciclista.nacionalidad;
-
-            articulo.appendChild(informacion);
-
+            articulo.append(nombre, imagen, dorsal, informacion);
             seccion.appendChild(articulo);
         });
+
+        document.querySelector("main").appendChild(seccion);
     }
 }
 
-
-// Crear el objeto Equipo
-let picnicPostNL = new Equipo(
+// Creación del equipo asignado
+const picnicPostNL = new Equipo(
     "Team Picnic-PostNL",
     "TPP",
     "Países Bajos"
@@ -106,75 +165,25 @@ let picnicPostNL = new Equipo(
 
 picnicPostNL.rellenarAtributos();
 
+// Información del equipo
+const seccionEquipo = document.createElement("section");
 
-// Buscar el encabezado Equipo
-let encabezadosEquipo = document.querySelectorAll("h2");
-let encabezadoEquipoPrincipal = null;
+const tituloEquipo = document.createElement("h3");
+tituloEquipo.textContent =
+    picnicPostNL.datosBasicos() + " - " + picnicPostNL.getPais();
 
-for (let encabezado of encabezadosEquipo) {
-    if (encabezado.textContent.trim().toLowerCase() === "equipo") {
-        encabezadoEquipoPrincipal = encabezado;
-        break;
-    }
-}
+seccionEquipo.appendChild(tituloEquipo);
 
+seccionEquipo.insertAdjacentHTML(
+    "beforeend",
+    picnicPostNL.getInformacionSecundaria()
+);
 
-// Crear las secciones
-if (encabezadoEquipoPrincipal) {
+const encabezadoEquipo = document.querySelector("main > h2");
 
-    // Sección con la información del equipo
-    let seccionEquipo = document.createElement("section");
+encabezadoEquipo.insertAdjacentElement("afterend", seccionEquipo);
 
-    let encabezado = document.createElement("h3");
-    encabezado.textContent =
-        picnicPostNL.datosBasicos() + " - " +
-        picnicPostNL.getPais();
+picnicPostNL.getPaginaWeb(seccionEquipo);
 
-    seccionEquipo.appendChild(encabezado);
-
-    seccionEquipo.insertAdjacentHTML(
-        "beforeend",
-        picnicPostNL.getInformacionSecundaria()
-    );
-
-    picnicPostNL.getPaginaWeb(seccionEquipo);
-
-    encabezadoEquipoPrincipal.insertAdjacentElement(
-        "afterend",
-        seccionEquipo
-    );
-
-
-    // Sección con la alineación de corredores
-    let seccionAlineacion = document.createElement("section");
-
-    seccionEquipo.insertAdjacentElement(
-        "afterend",
-        seccionAlineacion
-    );
-
-
-    // Leer los datos del archivo JSON
-    fetch("js/lavuelta.json")
-        .then(function(respuesta) {
-            return respuesta.json();
-        })
-        .then(function(datos) {
-
-            // Buscar el equipo Team Picnic PostNL
-            let equipoJSON = datos.equipos.find(function(equipo) {
-                return equipo.codigo_uci === "TPP";
-            });
-
-            if (equipoJSON) {
-                picnicPostNL.mostrarCiclistas(
-                    equipoJSON.corredores,
-                    seccionAlineacion
-                );
-            }
-
-        })
-        .catch(function(error) {
-            console.error("Error al leer los datos:", error);
-        });
-}
+// Lectura de la alineación desde el JSON
+picnicPostNL.leerEquipo();

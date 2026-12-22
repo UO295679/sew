@@ -12,13 +12,13 @@ $contenidoMain = $controlador->obtenerContenidoMain();
 <head>
     <meta charset="UTF-8">
     <title>LaVuelta2026: Administración</title>
-    <meta name="author" content="profes de sew">
-    <meta name="description" content="Administración de la base de datos">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Darío Corbeira Presno" />
+    <meta name="description" content="Administración de la base de datos" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="icon" href="../multimedia/favicon.ico">
-    <link rel="stylesheet" type="text/css" href="../estilo/estilo.css">
-    <link rel="stylesheet" type="text/css" href="../estilo/layout.css">
+    <link rel="icon" href="../multimedia/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="../estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="../estilo/layout.css" />
 
     <script src="../js/buscador.js" defer></script>
     <script src="../js/menu.js" defer></script>
@@ -56,13 +56,13 @@ $contenidoMain = $controlador->obtenerContenidoMain();
 <div>
     <search aria-label="Buscador">
         <label for="busqueda">
-            <img src="../multimedia/buscador.png" alt="icono lupa" width="16" height="16">
+            <img src="../multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
         </label>
-        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar...">
+        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
     </search>
 
     <a href="admin.php" aria-current="page">
-        <img src="../multimedia/admin.png" alt="" width="16" height="16">
+        <img src="../multimedia/admin.png" alt="" width="16" height="16" />
         Admin
     </a>
 </div>
@@ -74,10 +74,12 @@ $contenidoMain = $controlador->obtenerContenidoMain();
 </main>
 
 <footer>
-    <p>Profesores de SEW</p>
-    <address>
-        <a href="mailto:UOXXXXX@uniovi.es">UOXXXXX@uniovi.es</a>
-    </address>
+        <p>Darío Corbeira Presno</p>
+        <address>
+            <a href="mailto:UO295679@uniovi.es">
+                UO295679@uniovi.es
+            </a>
+        </address>
 </footer>
 
 </body>

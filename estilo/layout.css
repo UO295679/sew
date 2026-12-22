@@ -232,6 +232,7 @@ main p.calificacion {
 
     /* Especificidad: 001, 002 */
     header, div:has(search) {
+        /* ADVERTENCIA: redefinición de la propiedad con valor original  flex-direction: row */
         flex-direction: column;
     }
 
@@ -328,10 +329,8 @@ main p.calificacion {
 
     /* Especificidad: 003 */
     main > section > div {
-        /*ADVERTENCIA: redefinición de la propiedad con valor original width: 100%; */
         /*ADVERTENCIA: redefinición de la propiedad con valor original height: 65vh; */
         /*ADVERTENCIA: redefinición de la propiedad con valor original min-height: 25em; */
-        width: 100%;
         height: 60vh;
         min-height: 20em;
     }

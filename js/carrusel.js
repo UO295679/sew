@@ -13,6 +13,12 @@ class Carrusel {
 
         // Reservar el sitio del carrusel en el documento
         this.articulo = $("<article></article>");
+
+        let encabezado = $("<h2></h2>");
+        encabezado.text("Instantáneas de LaVuelta");
+
+        this.articulo.append(encabezado);
+
         $("main").append(this.articulo);
 
         let flickrAPI = "https://api.flickr.com/services/feeds/photos_public.gne?jsoncallback=?";
@@ -67,14 +73,10 @@ class Carrusel {
     // Mostrar la primera fotografía del carrusel
     mostrarFotografias() {
 
-        let encabezado = $("<h2></h2>");
-        encabezado.text("Instantáneas de LaVuelta");
-
-        this.imagen = $("<img>");
+        this.imagen = $("<img />");
         this.imagen.attr("src", this.fotografias[this.actual]);
         this.imagen.attr("alt", "Fotografía de La Vuelta");
 
-        this.articulo.append(encabezado);
         this.articulo.append(this.imagen);
 
         // Cambiar la fotografía cada tres segundos

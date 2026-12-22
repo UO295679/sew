@@ -136,8 +136,13 @@ class Formulario {
         }
 
         // Pregunta 9: desnivel
-        // No se puntúa al no disponer de un valor
-        // acumulado confirmado en la información consultada.
+        const desnivel = form.querySelector(
+            'input[name="desnivel"]'
+        ).value;
+
+        if (Number(desnivel) === 1217) {
+            this.puntuacion++;
+        }
 
         // Pregunta 10: descripción (no puntúa)
         this.descripcion = form.querySelector(

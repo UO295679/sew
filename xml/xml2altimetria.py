@@ -77,7 +77,6 @@ class Altimetria:
             nombre_hito = nombre.text.strip() if nombre is not None and nombre.text else ''
             tiene_nombre_explicito = bool(nombre_hito)
 
-            # Los puntos anonimos del XML no tienen nombre actualmente.
             if tipo == 'puntoAnonimo' and not nombre_hito:
                 nombre_hito = 'Punto km ' + str(float(distancia.text))
 

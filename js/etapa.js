@@ -365,7 +365,8 @@ class Etapa {
     }
 
     limpiarSelector() {
-        $("input[type='file']").closest("section").remove();
+        $("label[for='archivoXML']").remove();
+        $("input[type='file']").remove();
     }
 }
 
